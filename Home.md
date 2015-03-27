@@ -2,7 +2,7 @@
 
 Dobrodošli na početnu stranicu za projekat "Kviz". Na ovoj stranici se nalaze linkovi na dokumentaciju vezanu za projekat.
 
-Ovdje možete pogledati zapisnik sa intervjua koji je proveden s ciljem prikupljanja funkcionalnih zahtjeva za sistem.
+[Ovdje](https://github.com/SoftverInzenjeringETFSA/SI2014Tim8/wiki/Intervju) možete pogledati zapisnik sa intervjua koji je proveden s ciljem prikupljanja funkcionalnih zahtjeva za sistem.
 
 Ponudu možete vidjeti prateći ovaj link.
 
