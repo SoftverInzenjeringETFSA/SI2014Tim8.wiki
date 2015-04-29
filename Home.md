@@ -6,5 +6,4 @@ Dobrodošli na početnu stranicu za projekat "Kviz". Na ovoj stranici se nalaze 
 
 Ponudu možete vidjeti prateći [ovaj](https://github.com/SoftverInzenjeringETFSA/SI2014Tim8/blob/master/Ponuda.pdf) link.
 
-Specifikacija zahtjeva (Software requirements specification - SRS) je dostupna putem [ovog linka](https://github.com/SoftverInzenjeringETFSA/SI2014Tim8/blob/master/SRS.pdf).
-
+Specifikacija zahtjeva (Software requirements specification - SRS) je dostupna putem [ovog linka](https://github.com/SoftverInzenjeringETFSA/SI2014Tim8/blob/master/SRS%20verzija2.pdf).
