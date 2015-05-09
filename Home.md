@@ -9,3 +9,5 @@ Ponudu možete vidjeti prateći [ovaj](https://github.com/SoftverInzenjeringETFS
 Specifikacija zahtjeva (Software requirements specification - SRS) je dostupna putem [ovog linka](https://github.com/SoftverInzenjeringETFSA/SI2014Tim8/blob/master/SRS%20verzija2.pdf).
 
 Dizajn sistema možete vidjeti na [ovom](https://github.com/SoftverInzenjeringETFSA/SI2014Tim8/blob/master/Dizajn%20sistema%20v1.0.pdf) linku
+
+Pratite sljedeći link da biste vidjeli [Uputstvo za uspostavu radnog okruženja](https://github.com/SoftverInzenjeringETFSA/SI2014Tim8/blob/master/uputstvo.pdf)
