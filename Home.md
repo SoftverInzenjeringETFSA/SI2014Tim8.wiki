@@ -11,3 +11,5 @@ Specifikacija zahtjeva (Software requirements specification - SRS) je dostupna p
 Dizajn sistema možete vidjeti na [ovom](https://github.com/SoftverInzenjeringETFSA/SI2014Tim8/blob/master/Dizajn%20sistema%20v1.0.pdf) linku
 
 Uputstvo za uspostavu radnog okruženja možete vidjeli na sljedećem [linku](https://github.com/SoftverInzenjeringETFSA/SI2014Tim8/blob/master/uputstvo.pdf)
+
+[Ovdje](https://github.com/SoftverInzenjeringETFSA/SI2014Tim8/blob/master/KvizBiz.zip) možete preuzeti instalacionu datoteku za aplikaciju.
